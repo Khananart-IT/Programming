@@ -6,19 +6,19 @@
 
 1. ห้ามขึ้นต้นด้วยตัวเลข!: ชื่อตัวแปรต้องขึ้นต้นด้วยตัวอักษร (a-z, A-Z) หรือเครื่องหมายขีดล่าง (_) เท่านั้น
 
-✅ ถูกต้อง: user1, _score, item_2
+ถูกต้อง: user1, _score, item_2
 
-❌ ผิด: 1user, 2nd_place
+ผิด: 1user, 2nd_place
 
 2. ห้ามมีเว้นวรรคและอักขระพิเศษ: ใช้ได้เฉพาะตัวอักษร ตัวเลข และ _ เท่านั้น **(ห้ามใช้ -, @, $, %, !)**
 
-✅ ถูกต้อง: total_price, my_name
+ถูกต้อง: total_price, my_name
 
-❌ ผิด: total price, total-price, user@name
+ผิด: total price, total-price, user@name
 
 3. ห้ามใช้คำสงวน (Reserved Keywords): ห้ามนำคำสั่งพื้นฐานของ Python มาตั้งเป็นชื่อตัวแปร เช่น if, else, for, while, True, False, None, class, def, return
 
-❌ ผิด: class = "Math", if = 10
+ผิด: class = "Math", if = 10
 
 ### 2. ข้อควรระวังที่พบบ่อย (Common Pitfalls — รันผ่านแต่อาจเกิดบั๊ก)
 ข้อเหล่านี้โค้ดอาจจะยังไม่พังในบรรทัดที่ประกาศ แต่จะสร้างปัญหาตามมาในภายหลัง
@@ -40,13 +40,13 @@ Python ยอมให้เราตั้งชื่อตัวแปรซ�
 ฟังก์ชันเดิมจะพังและใช้งานไม่ได้อีก ในไฟล์นั้น
 
     sum = 100              # ตั้งชื่อตัวแปรทับฟังก์ชัน sum()
-    total = sum([1, 2, 3]) # ❌ Error! TypeError: 'int' object is not callable
+    total = sum([1, 2, 3]) # Error! TypeError: 'int' object is not callable
 
 3. การเรียกใช้ตัวแปรก่อนประกาศค่า
 
 Python อ่านโค้ดจากบนลงล่าง หากเรียกใช้ตัวแปรที่ยังไม่เคยสร้างมาก่อน จะเกิด NameError ทันที
 
-    print(score)  # ❌ NameError: name 'score' is not defined
+    print(score)  # NameError: name 'score' is not defined
     score = 50
 
 4. การกำหนดค่าให้ตัวแปรพร้อมกัน (Multiple Assignment) กับข้อมูลที่แก้ไขได้ (Mutable)
