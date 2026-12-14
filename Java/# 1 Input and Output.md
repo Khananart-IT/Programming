@@ -9,6 +9,7 @@
     import java.util.Scanner;
 
 2.สร้าง Object เพื่อเชื่อมต่อระหว่างคีย์บอร์ดกับโปรแกรม
+
 ตัวอย่าง:
 
     Scanner sc = new Scanner(System.in);
