@@ -2,8 +2,6 @@
 ### 1.ตัวกำหนดค่า (Assignment Operator)
 ในภาษา java เครื่องหมายเท่ากับ (=) ใช้สำหรับการกำหนดค่า โดยนำค่าจากทางฝั่งขวาของเครื่องหมายเท่ากับไปเก็บในตัวแปรฝั่งซ้าย
 
-ซึ่งนิพจน์ของเครื่องหมายเท่ากับ (=) หลังทำงานเสร็จจะเป็น void ซึ่งจะเป็นตัวบ่งบอกว่า Method หรือ นิพจน์นั้นไม่มีค่าที่จะส่งกลับ(Return)
-
 ### 2.ตัวดำเนินการทางคณิตศาสตร์
 ใช้สำหรับการดำเนินการทางคณิตศาสตร์ทั่วไป ซึ่งประกอบด้วย: บวก (+), ลบ (-), คูณ (*), หาร (/), หารเอาเศษ (%)
 
@@ -31,22 +29,22 @@
 
 เมื่อชนิดข้อมูลแต่ละชนิดมาบวกกันจะได้ชนิดข้อมูลดังนี้
 
-    long + long = class java.lang.Long
-    long + int = class java.lang.Long
-    long + double = class java.lang.Double
-    long + float = class java.lang.Float
-    int + long = class java.lang.Long
-    int + int = class java.lang.Integer
-    int + double = class java.lang.Double
-    int + float = class java.lang.Float
-    double + long = class java.lang.Double
-    double + int = class java.lang.Double
-    double + double= class java.lang.Double
-    double + float = class java.lang.Double
-    float + long = class java.lang.Float
-    float + int = class java.lang.Float
-    float + double = class java.lang.Double
-    float + float = class java.lang.Float
+    long + long = long
+    long + int = long
+    long + double = double
+    long + float = float
+    int + long = long
+    int + int = int
+    int + double = double
+    int + float = float
+    double + long = double
+    double + int = double
+    double + double= double
+    double + float = double
+    float + long = float
+    float + int = float
+    float + double = double
+    float + float = float
 
 ### 3.การคำนวณและการกำหนดค่า
 เป็นการผสมการทำงานของตัวดำเนินการทางคณิตศาสตร์และการกำหนดค่าเข้าด้วยกันและเขียนคำสั่งในรูปแบบย่อ
@@ -106,9 +104,9 @@
             System.out.println("line 3: "+a);
 
             int b = 10;
-            System.out.println("line 1: "+b);
-            System.out.println("line 2: "+ (++b));
-            System.out.println("line 3: "+b);
+            System.out.println("line 4: "+b);
+            System.out.println("line 5: "+ (++b));
+            System.out.println("line 6: "+b);
             
         }
     }
@@ -117,9 +115,9 @@
         Output: line 1: 10
                 line 2: 10
                 line 3: 11
-                line 1: 10
-                line 2: 11
-                line 3: 11
+                line 4: 10
+                line 5: 11
+                line 6: 11
     */
 
 จะสังเกตได้ว่าในบรรทัดที่ 1-3 เป็นของ a ในบรรทัดที่ 2 จะแสดงผลก่อนแล้วจึงค่อยเพิ่มค่า 1 เข้าไปสังเกตได้จากการแสดงผลในบรรทัดที่ 3
@@ -130,10 +128,12 @@
 
 |ลำดับ|เรียงจาก|ตัวดำเนินการ|
 | -------- | -------- | -------- |
-|1| ขวาไปซ้าย (R to L) |++, --, +, -, ~, !, ( )|
+|1| ขวาไปซ้าย (R to L) |+, -, ~, !|
 |2| ซ้ายไปขวา (L to R) | *, /, % |
 |3| ซ้ายไปขวา (L to R) | +, - |
-|4| ขวาไปซ้าย (R to L) | =, +=, -=, *=, /=, %=, <<=, >>=, >>>=, &=, ^=, '|='|
+|4| ขวาไปซ้าย (R to L) | =, +=, -=, *=, /=, %=, <<=, >>=, >>>=, &=, ^=, |=|
+
+**หมายเหตุ! วงเล็บ ( ) และ a++ a-- (Postfix) จริงๆ แล้วทำงานจาก ซ้ายไปขวา (L to R) และมีความสำคัญสูงกว่า ++a --a (Prefix) ที่ทำงานจากขวาไปซ้าย**
 
 ### 6.ตัวดำเนินการที่ใช้กับข้อมูลชนิด String
 String เป็น object ที่มีตัวดำเนินการที่ใช้ในการเชื่อมข้อความสองข้อความเข้าด้วยกันโดยใช้เครื่องหมาย + อาทิเช่น
@@ -153,12 +153,12 @@ String เป็น object ที่มีตัวดำเนินการ�
             int a = 10, b = 20, c = 5;
             System.out.println(10 + 20 + 30);
             System.out.println(a + 20 + c);
-            System.out.println(a + b + “30”)
-            System.out.println(“a” + b + c);
-            System.out.println(a + “20” + c);
-            System.out.println(“a” + “b” + c);
-            System.out.println(“I’m ” + (b + c));
-            System.out.println(“I’m ” + b + c);
+            System.out.println(a + b + "30");
+            System.out.println("a" + b + c);
+            System.out.println(a + "20" + c);
+            System.out.println("a" + "b" + c);
+            System.out.println("I'm " + (b + c));
+            System.out.println("I'm " + b + c);
         }
     }
 
@@ -178,6 +178,6 @@ String เป็น object ที่มีตัวดำเนินการ�
 
 |คำสั่ง|ความหมาย|การใช้งาน|การเปรียบเทียบ|
 | -------- | -------- | -------- | -------- |
-|void|ถูกใช้เฉพาะในบริบทของประเภทการส่งคืน method หรือนิพจน์ จะมีความหมายว่า "จะไม่ส่งคืนค่าใดๆกลับคืน"|ใช้งานได้กับ method, นิพจน์| ไม่สามารถเปรียบเทียบกับสิ่งใดได้ เนื่องจากจะไม่ส่งคืนค่า|
-|null|*เป็นค่า* ไม่ใช่ Data Type มันแสดงถึงการไม่มีค่าสำหรับ Data Type ประเภทอ้างอิง จะมีความหมายว่า "เป็นค่าเริ่มต้นสำหรับการอ้างอิงวัตถุ บ่งชี้ว่าข้อมูลอ้างอิงไม่ได้ชี้ไปที่วัตถุใดๆในหน่วยความจำ"|ใช้งานกับ การอ้างอิงวัตถุ|สามารถเแรียบเทียบการอ้างอิงวัตถุกับ "null" เพื่อดูว่าชี้ไปที่วัตถุใดๆหรือไม่|
+|void|ถูกใช้เฉพาะในบริบทของประเภทการส่งคืน method จะมีความหมายว่า "จะไม่ส่งคืนค่าใดๆกลับคืน"|ใช้งานได้กับ method เท่านั้น| ไม่สามารถเปรียบเทียบกับสิ่งใดได้ เนื่องจากจะไม่ส่งคืนค่า|
+|null|*เป็นค่า* ไม่ใช่ Data Type มันแสดงถึงการไม่มีค่าสำหรับ Data Type ประเภทอ้างอิง จะมีความหมายว่า "เป็นค่าเริ่มต้นสำหรับการอ้างอิงวัตถุ บ่งชี้ว่าข้อมูลอ้างอิงไม่ได้ชี้ไปที่วัตถุใดๆในหน่วยความจำ"|ใช้งานกับ การอ้างอิงวัตถุ|สามารถเปรียบเทียบการอ้างอิงวัตถุกับ "null" เพื่อดูว่าชี้ไปที่วัตถุใดๆหรือไม่|
 
