@@ -48,7 +48,7 @@ Chained Comparison: ในภาษา Python สามารถเขียน�
 
 ตัวอย่างที่ 2: การใช้ if ซ้อนกันหลายชุด
 
-temp = 36
+    temp = 36
 
     if temp > 35:
         print("อากาศร้อนจัด")  # <-- Output จะแสดงผลอันนี้
