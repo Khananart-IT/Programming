@@ -90,3 +90,19 @@ Set คือกลุ่มข้อมูลที่ ไม่มีลำด
     print(a.intersection(b)) #Intersection เหมือนกัน
     print(a - b)  # Difference (อยู่ใน a แต่ไม่อยู่ใน b): {1, 2}
     print(a.difference(b)) #Difference เหมือนกัน
+
+### 3. เทคนิคการเขียนแบบย่อ (Comprehension)
+เป็นเอกลักษณ์ของ Python ที่ช่วยย่อ `for` Loop และ `if` สำหรับสร้าง List, Dictionary หรือ Set ใหม่ให้จบในบรรทัดเดียว
+
+    # 1. List Comprehension: สร้าง List เลขยกกำลังสองเฉพาะเลขคู่
+    # รูปแบบ: [ผลลัพธ์ for ตัวแปร in ข้อมูล if เงื่อนไข]
+    even_squares = [x ** 2 for x in range(1, 7) if x % 2 == 0]
+    print(even_squares)  # [4, 16, 36]
+
+    # 2. Dict Comprehension: สร้าง Dict จับคู่เลขกับค่ายกกำลังสอง
+    square_dict = {x: x ** 2 for x in range(1, 4)}
+    print(square_dict)   # {1: 1, 2: 4, 3: 9}
+
+    # 3. Set Comprehension: สร้าง Set ที่ตัดตัวซ้ำอัตโนมัติ
+    unique_lengths = {len(word) for word in ["cat", "dog", "apple"]}
+    print(unique_lengths)  # {3, 5}
