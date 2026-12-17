@@ -38,7 +38,7 @@ List เป็นตัวเดียวที่เลือกใช้ได
     sorted_set_list = sorted(s)      # [10, 20, 30] (ได้ออกมาเป็น List ที่เรียงแล้ว)
     sorted_set = set(sorted(s))      # {10, 20, 30} ได้ออกมาเป็น Set ที่เรียงแล้ว
 
-### 4.การเรียงข้อมูลใน Dictionary
+### $\color{red}{\text{4.การเรียงข้อมูลใน Dictionary}}$
 Dictionary มีทั้ง Key และ Value ทำให้สามารถเลือกเรียงได้ 3 รูปแบบ:
 
     scores = {"Mark": 80, "Alice": 95, "Bob": 70}
@@ -57,7 +57,7 @@ Dictionary มีทั้ง Key และ Value ทำให้สามาร
     print(sorted_dict)  
     # {'Alice': 95, 'Mark': 80, 'Bob': 70}
 
-### 5.การกำหนดเงื่อนไขการเรียงขั้นสูงด้วย key=
+### $\color{red}{\text{5.การกำหนดเงื่อนไขการเรียงขั้นสูงด้วย key=}}$
 พารามิเตอร์ key ช่วยให้กำหนดกติกาการเรียงได้อิสระ โดยมักใช้คู่กับฟังก์ชันพื้นฐานหรือ lambda
 
     words = ["banana", "pie", "Washington", "book"]
