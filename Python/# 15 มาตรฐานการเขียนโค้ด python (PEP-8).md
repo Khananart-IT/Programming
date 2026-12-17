@@ -6,8 +6,8 @@ PEP 8 (Python Enhancement Proposal 8) คือคู่มือมาตรฐ
 
 |สิ่งที่ตั้งชื่อ|รูปแบบ|ตัวอย่าง|
 | -------- | -------- | -------- |
-|ตัวแปร-ฟังก์ชัน|snake_case (ตัวพิมพ์เล็กคั่นด้วย _)|total_price, calculate_area()|
-|ค่าคงที่|UPPER_SNAKE_CASE (ตัวพิมพ์ใหญ่ทั้งหมด ถ้าจะคั่น คั่นด้วย _)|MAX_RETRY = 3, PI = 3.14|
+|ตัวแปร-ฟังก์ชัน|snake_case (ตัวพิมพ์เล็กคั่นด้วย _ )|total_price, calculate_area()|
+|ค่าคงที่|UPPER_SNAKE_CASE (ตัวพิมพ์ใหญ่ทั้งหมด ถ้าจะคั่น คั่นด้วย _ )|MAX_RETRY = 3, PI = 3.14|
 |class|PascalCase (ขึ้นต้นคำด้วยตัวพิมพ์ใหญ่)|StudentProfile, BankAccount|
 |ชื่อไฟล์ / โมดูล|ตัวพิมพ์เล็กสั้นๆ (ใช้ _ ได้ถ้าจำเป็น)|utils.py, data_helper.py|
 
