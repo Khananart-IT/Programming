@@ -91,7 +91,7 @@ Set คือกลุ่มข้อมูลที่ ไม่มีลำด
     print(a - b)  # Difference (อยู่ใน a แต่ไม่อยู่ใน b): {1, 2}
     print(a.difference(b)) #Difference เหมือนกัน
 
-### 3. เทคนิคการเขียนแบบย่อ (Comprehension)
+### $\color{red}{\text{3. เทคนิคการเขียนแบบย่อ (Comprehension)}}$
 เป็นเอกลักษณ์ของ Python ที่ช่วยย่อ `for` Loop และ `if` สำหรับสร้าง List, Dictionary หรือ Set ใหม่ให้จบในบรรทัดเดียว
 
     # 1. List Comprehension: สร้าง List เลขยกกำลังสองเฉพาะเลขคู่
