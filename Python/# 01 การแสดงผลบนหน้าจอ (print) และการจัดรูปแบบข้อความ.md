@@ -110,7 +110,7 @@
 |**\\" , \\'**|พิมพ์เครื่องหมายอัญประกาศ|print("He said \"Hi\"")|He said "Hi"|
 |**\\\\**|พิมพ์เครื่องหมาย Backslash|print("C:\\\\Users\\\\Jeff")|C:\Users\Jeff|
 
-## $\color{red}{\text{10. Multi-line Strings (พิมพ์ข้อความยาวหลายบรรทัด)}}$
+### $\color{red}{\text{10. Multi-line Strings (พิมพ์ข้อความยาวหลายบรรทัด)}}$
 ถ้าต้องพิมพ์ข้อความยาวมากๆ เช่น จดหมาย คำอธิบาย หรือเมนูอาหาร การใช้ f-string ร่วมกับ Triple Quotes (""" หรือ ''')
 
 จะช่วยรักษารูปแบบการเว้นบรรทัดไว้ตามที่คุณพิมพ์เป๊ะๆ เลย!
@@ -126,7 +126,7 @@
     """
     print(menu)
 
-### 11. Raw Strings (r"") - ปิดการทำงานของ Escape Characters
+### $\color{red}{\text{11. Raw Strings (r"") - ปิดการทำงานของ Escape Characters}}$
 เวลาทำงานกับ Path ของไฟล์ใน Windows หรือ Regular Expressions (Regex) สัญลักษณ์ \ มักจะตีกับ \n หรือ \t จนโค้ดพัง ให้ใส่ r 
 ข้างหน้าข้อความเพื่อบอก Python ว่า "ไม่ต้องแปลงสัญลักษณ์ใดๆ ทั้งสิ้น!"
 
