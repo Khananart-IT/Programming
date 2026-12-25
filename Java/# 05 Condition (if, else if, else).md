@@ -80,6 +80,27 @@
                 true
     */
 
+2.3. ข้อสังเกต
+
+หากไม่ใส่ {} หลังคำสั่ง if ขอบเขตของ if จะครอบคลุม เพียง 1 คำสั่ง (บรรทัดแรก) ถัดไปเท่านั้น ส่วนบรรทัดที่เหลือจะถือว่าอยู่นอก if และทำงานตามปกติเสมอ (ในตัวอย่างนี้ x > 10 เป็นเท็จ บรรทัดแรกจึงไม่ทำงาน)
+
+จากตัวอย่างโค้ด:
+
+    public  class Main {
+        public static void main(String[] args) {
+            int x = 10;
+            if (x > 10) 
+                System.out.println("Good One!"); // บรรทัดนี้จะไม่ทำงานเพราะเป็นเท็จ
+                System.out.println("good TwO!"); // บรรทัดนี้จะทำงาน
+            System.out.println("Good! 3"); // บรรทัดนี้จะทำงานปกติ
+        }
+    }
+    /*
+        Output: good TwO!
+                Good! 3
+    */
+
+
 ### 3. การสร้าง condition กับตัวแปรประเภท String
 เนื่องจากตัวแปร String เป็นตัวแปรชนิดข้อมูลแบบอ้างอิง **จึงไม่สามารถใช้ตัวดำเนินการทางเปรียบเทียบและตรรกศาสตร์** ได้
 
@@ -179,7 +200,8 @@
             // ตั้งแต่ Java 7 เป็นต้นมา switch-case รองรับชนิดข้อมูล String และ enum เพิ่มเติมด้วย
             case 1: System.out.print("Value is one");
             break;
-            case 2: System.out.print("Value is two");
+            case 2: case 3: System.out.print("Value is two or three"); 
+            // สามารถเขียน case ต่อกันได้แบบนี้กรณีที่ต้องการให้การทำงานคำสั่งนี้มากกว่า 1 case
             break;
             default: System.out.print("Other");
             // ถ้าค่าของนิพจน์ไม่ตรงกับค่าใดเลยจะทำชุดคำสั่งของ default (โดย default จะมีหรือไม่มีก็ได้)
